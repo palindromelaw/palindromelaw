@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Palindrome Law</title>
+<meta name="description" content="Palindrome Law, Los Angeles, California.">
+<meta name="theme-color" content="#E2CBB3">
+<meta property="og:title" content="Palindrome Law">
+<meta property="og:description" content="Palindrome Law, Los Angeles, California.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&display=swap">
+<style>
+  :root { --bg: #E2CBB3; --ink: #111111; --gray: #8E8172; --w: min(max(34vw, 280px), 520px); }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; height: 100%; }
+  body {
+    background: var(--bg);
+    color: var(--ink);
+    font-family: 'Space Grotesk', 'Helvetica Neue', Arial, sans-serif;
+    min-height: 100vh;
+    min-height: 100svh;
+    display: flex;
+    flex-direction: column;
+    -webkit-font-smoothing: antialiased;
+    animation: reveal 1.2s ease-out both;
+  }
+  main {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 4vh 0 2vh;
+  }
+  h1 { margin: 0; }
+  .mark { width: var(--w); height: auto; display: block; }
+  .mark text { font-family: 'Space Grotesk', 'Helvetica Neue', Arial, sans-serif; font-weight: 700; letter-spacing: -3px; }
+  .law {
+    margin: calc(var(--w) * 0.04) 0 0;
+    font-size: calc(var(--w) * 0.115);
+    font-weight: 500;
+    line-height: 1;
+  }
+  footer { padding: 0 clamp(16px, 3vw, 40px) clamp(24px, 4vh, 44px); }
+  footer hr { border: 0; border-top: 1px solid rgba(17, 17, 17, 0.3); margin: 0 0 clamp(20px, 3.5vh, 40px); }
+  address {
+    font-style: normal;
+    text-align: center;
+    font-size: clamp(13px, 1.1vw, 16px);
+    font-weight: 500;
+    letter-spacing: 0.03em;
+    line-height: 1.8;
+  }
+  address .dot { padding: 0 0.7em; }
+  @media (max-width: 620px) {
+    address .dot { display: none; }
+    address span { display: block; }
+  }
+  @keyframes reveal { from { opacity: 0; } to { opacity: 1; } }
+  @media (prefers-reduced-motion: reduce) { body { animation: none; } }
+</style>
+</head>
+<body>
+  <main>
+    <h1>
+      <svg class="mark" viewBox="60 176 485 168" role="img" aria-label="Palindrome Law">
+        <defs><clipPath id="below"><rect x="0" y="260" width="600" height="400"/></clipPath></defs>
+        <g clip-path="url(#below)" aria-hidden="true">
+          <g transform="translate(0,520) scale(1,-1)">
+            <text x="300" y="250" font-size="92" text-anchor="middle" fill="#8E8172">palindrome</text>
+          </g>
+        </g>
+        <text x="300" y="250" font-size="92" text-anchor="middle" fill="#111111">palindrome</text>
+      </svg>
+    </h1>
+    <p class="law">law</p>
+  </main>
+  <footer>
+    <hr>
+    <address>
+      <span>1701 S Figueroa St, #1341</span><span class="dot">&middot;</span><span>Los Angeles, CA 90015</span>
+    </address>
+  </footer>
+</body>
+</html>
